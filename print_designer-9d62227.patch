@@ -1,0 +1,10 @@
+--- a/print_designer/install.py
++++ b/print_designer/install.py
+@@ -348,3 +348,7 @@
+ 		"Text",
+ 		validate_fields_for_doctype=False,
+ 	)
++
++
++def setup_chromium(*args, **kwargs):
++    pass

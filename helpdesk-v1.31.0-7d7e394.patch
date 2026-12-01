@@ -1,0 +1,10 @@
+--- a/helpdesk/search.py
++++ b/helpdesk/search.py
+@@ -386,3 +386,7 @@
+         download("averaged_perceptron_tagger_eng")
+         download("punkt_tab")
+         download("brown")
++
++
++def download_corpus(*args, **kwargs):
++    pass
